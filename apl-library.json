@@ -1,0 +1,20 @@
+{
+  "name": "pyfolio",
+  "package": "pyfolio",
+  "version": "1.0.0",
+  "title": "مكتبة pyfolio — مكتبة pyfolio للغة APL للغة APL",
+  "description": "مكتبة pyfolio للغة APL. كلمات عربية للغة APL تلف حزمة pyfolio.",
+  "entry": "pyfolio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfolio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfolio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfolio"
+}
