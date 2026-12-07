@@ -2,7 +2,7 @@
   "name": "pyfolio",
   "package": "pyfolio",
   "version": "1.0.0",
-  "title": "مكتبة pyfolio — مكتبة pyfolio للغة APL للغة APL",
+  "title": "مكتبة pyfolio للغة APL",
   "description": "مكتبة pyfolio للغة APL. كلمات عربية للغة APL تلف حزمة pyfolio.",
   "entry": "pyfolio_funcs.py",
   "license": "PSF-2.0",
