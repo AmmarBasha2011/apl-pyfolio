@@ -1,20 +1,21 @@
 {
- "name": "pyfolio",
- "package": "pyfolio",
- "version": "1.0.0",
- "title": "مكتبة pyfolio للغة APL",
- "description": "تحليل أداء المحافظ ومخاطرها بأسماء عربية: العوائد والانسحاب والرسم.",
- "entry": "pyfolio_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "pyfolio"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "pyfolio"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-pyfolio"
+  "name": "pyfolio",
+  "package": "pyfolio",
+  "version": "1.0.0",
+  "title": "مكتبة pyfolio للغة APL",
+  "description": "تحليل أداء المحافظ ومخاطرها بأسماء عربية: العوائد والانسحاب والرسم. Needs six (and, once six is present, the next import failure names whatever else is missing); its own metadata declares nothing.",
+  "entry": "pyfolio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfolio",
+    "six"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfolio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfolio"
 }
